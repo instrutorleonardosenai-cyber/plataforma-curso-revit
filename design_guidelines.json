@@ -1,0 +1,74 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "design_philosophy": "Rigorous, clean, and engineering-focused design. Emphasizes authority and clarity using the SENAI standard visual identity.",
+  "colors": {
+    "primary": "#E3000F",
+    "secondary": "#0055A4",
+    "background": "#F7FAFC",
+    "text": "#1A1A2E",
+    "surface": "#FFFFFF",
+    "border": "#E2E8F0",
+    "practical_activity_bg": "#EFF6FF",
+    "practical_activity_border": "#1E3A8A"
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk, sans-serif",
+    "body_font": "IBM Plex Sans, sans-serif",
+    "rules": {
+      "headings": "Bold, tight tracking, strict alignment.",
+      "body": "Legible, moderate scales, clean.",
+      "hierarchy": "Clear distinctions. H1 should not exceed text-6xl. Use tracking-tight on headers."
+    }
+  },
+  "spacing_and_layout": {
+    "system": "Tailwind spacing scale. Prefer geometric precision.",
+    "bento_grid": "Use structured grid layout for course modules and summary cards. Tight gaps (gap-4 or gap-6) for dashboards.",
+    "alignment": "Left-align for text and data, ensuring strict visual rhythms."
+  },
+  "components_strategy": {
+    "hero_section": {
+      "type": "full-screen",
+      "overlay": "bg-black/50 or linear gradient from dark to transparent ensuring text contrast.",
+      "content": "Title: 'Revit Architecture - Formação Profissional (40h)'. Call to Action: 'Acessar Aulas' button in primary red (#E3000F)."
+    },
+    "cards": {
+      "style": "Flat surface, sharp edges or subtle roundness (rounded-md max), 1px border (#E2E8F0).",
+      "hover": "Slight lift (-translate-y-1) and subtle shadow."
+    },
+    "buttons": {
+      "primary": "Solid primary color (#E3000F), sharp corners or slight radius, high contrast white text.",
+      "download": "Large, prominent buttons in secondary blue (#0055A4) for lesson resources."
+    },
+    "practical_activity_block": {
+      "style": "Highlighted block with background blue-50 (#EFF6FF) and border blue-900 (#1E3A8A), rigorous padding (p-6 or p-8)."
+    }
+  },
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1635006459494-c9b9665a666e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmUlMjAzZCUyMG1vZGVsJTIwQklNfGVufDB8fHx8MTc3OTc0NzMwN3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Hero section modern BIM architecture model.",
+      "category": "hero"
+    },
+    "instructor": {
+      "url": "https://images.unsplash.com/photo-1570470836811-78ef04bb23d3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBlbmdpbmVlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3OTc0NzMwN3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Instructor professional portrait.",
+      "category": "portrait"
+    },
+    "decorative_pattern": {
+      "url": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxibHVlcHJpbnQlMjBhcmNoaXRlY3R1cmFsJTIwcGF0dGVybnxlbnwwfHx8fDE3Nzk3NDczMDd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Blueprint pattern for section backgrounds if needed.",
+      "category": "background"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build a static Single Page Application (SPA) using React Router DOM. No backend.",
+    "Load lesson data exclusively from src/data/lessons.json.",
+    "Implement two routes: '/' for Dashboard and '/lesson/:id' for the Lesson Detail.",
+    "Dashboard must contain a Hero section with the specified background image, summary cards, and a grid of lessons divided by modules.",
+    "Lesson Detail page must include a back button, title, hours, resources area with large download buttons, and the practical activity block.",
+    "Use Lucide React for icons.",
+    "Follow the specific Senai color scheme: #E3000F (Red), #0055A4 (Blue), #F7FAFC (Light BG), #1A1A2E (Text).",
+    "CRITICAL: All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  ]
+}
