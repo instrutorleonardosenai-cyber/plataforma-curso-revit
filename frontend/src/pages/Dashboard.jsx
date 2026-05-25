@@ -4,8 +4,6 @@ import {
   Clock,
   Target,
   UserCircle2,
-  FileText,
-  FolderArchive,
   ArrowDown,
   CheckCircle2,
   Layers,
