@@ -32,3 +32,15 @@ Architecture / civil engineering students enrolled in SENAI's 40h Revit course. 
 - P2: Optional dark-mode variant
 - P2: Add a "marcar como concluída" local-storage progress tracker per lesson
 - P2: Print-friendly stylesheet for lesson detail
+
+## Iteration 2 (2025-12)
+- [x] Replaced all "EAD" / "Plataforma EAD" references with "Apoio Presencial" (Header, Footer, badges)
+- [x] Updated hero subtitle to reflect role as support platform for in-person course
+- [x] Lesson card "Materiais de apoio" badge → "Materiais da Aula"; same for LessonDetail resources header
+- [x] Removed `instrutor@senai.com.br` and added Google Classroom + WhatsApp support cards in Footer
+- [x] New "Diretrizes Institucionais SENAI" section on Dashboard with 3 cards:
+  - Presença e Vestimenta (red accent, 75% mínimo, lista de proibições)
+  - Cancelamento de Matrícula (gratuitos automático após 2 faltas; pagos presencial/email)
+  - Secretaria (tel (18) 3902-8501, WhatsApp (18) 98206-0021, email secretaria914@sp.senai.br)
+- [x] Lesson route now tolerant of unpadded ids (`/lesson/1` resolves to `01`)
+- [x] testing_agent_v3 iteration_2.json: 51/51 PASS (100%)

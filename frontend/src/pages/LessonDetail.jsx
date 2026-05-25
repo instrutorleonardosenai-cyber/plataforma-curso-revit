@@ -15,16 +15,18 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const findLesson = (id) => {
+  const padded = String(id).padStart(2, "0");
   for (const mod of data.modules) {
-    const found = mod.lessons.find((l) => l.id === id);
+    const found = mod.lessons.find((l) => l.id === padded);
     if (found) return { lesson: found, module: mod };
   }
   return null;
 };
 
 const getNeighbors = (id) => {
+  const padded = String(id).padStart(2, "0");
   const flat = data.modules.flatMap((m) => m.lessons);
-  const idx = flat.findIndex((l) => l.id === id);
+  const idx = flat.findIndex((l) => l.id === padded);
   return {
     prev: idx > 0 ? flat[idx - 1] : null,
     next: idx >= 0 && idx < flat.length - 1 ? flat[idx + 1] : null,
