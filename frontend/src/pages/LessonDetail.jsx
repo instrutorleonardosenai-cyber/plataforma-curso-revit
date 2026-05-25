@@ -162,7 +162,7 @@ const LessonDetail = () => {
             </span>
           </div>
           <h2 className="font-heading text-2xl font-extrabold leading-tight tracking-tight text-[#1A1A2E] sm:text-3xl">
-            Materiais de apoio
+            Materiais da Aula
           </h2>
           <p className="max-w-2xl text-sm leading-relaxed text-slate-600">
             Faça o download do material teórico (PDF) e do arquivo base utilizado

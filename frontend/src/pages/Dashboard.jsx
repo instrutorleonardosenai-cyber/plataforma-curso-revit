@@ -8,6 +8,12 @@ import {
   CheckCircle2,
   Layers,
   Trophy,
+  ShieldAlert,
+  Info,
+  Building2,
+  Phone,
+  MessageCircle,
+  Mail,
 } from "lucide-react";
 import data from "@/data/lessons.json";
 import Header from "@/components/Header";
@@ -92,7 +98,7 @@ const LessonCard = ({ lesson, isFinal }) => {
             className="inline-flex items-center gap-1.5 bg-[#EFF6FF] px-2 py-1 font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#0055A4]"
           >
             <CheckCircle2 className="h-3 w-3" />
-            Materiais de apoio
+            Materiais da Aula
           </span>
         ) : (
           <span className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-slate-400">
@@ -158,9 +164,10 @@ const Dashboard = () => {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
-            Domine o fluxo completo de modelagem BIM — da configuração inicial à
-            entrega de pranchas executivas. Conteúdo prático, documentação
-            técnica e padrão ABNT.
+            Plataforma digital de apoio aos alunos do curso presencial. Acesse o
+            cronograma de aulas, faça o download dos materiais didáticos (PDFs e
+            arquivos base) e consulte as diretrizes para a execução e entrega
+            das atividades práticas.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -326,6 +333,207 @@ const Dashboard = () => {
             </div>
           ))}
         </div>
+
+        {/* DIRETRIZES INSTITUCIONAIS */}
+        <section
+          id="diretrizes"
+          data-testid="diretrizes-section"
+          className="mt-24"
+        >
+          <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
+            <div className="max-w-2xl">
+              <div className="flex items-center gap-3">
+                <span className="h-px w-10 bg-[#E3000F]" />
+                <span className="font-mono-tech text-[11px] uppercase tracking-[0.24em] text-[#0055A4]">
+                  Diretrizes Institucionais SENAI
+                </span>
+              </div>
+              <h2 className="font-heading mt-5 text-3xl font-extrabold leading-tight tracking-tight text-[#1A1A2E] sm:text-4xl">
+                Normas, presença e canais oficiais
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-slate-600">
+                Leia atentamente as diretrizes abaixo. O cumprimento destas regras
+                é obrigatório para todos os alunos matriculados no curso.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
+            {/* Card 1 — Presença e Vestimenta */}
+            <article
+              data-testid="diretriz-card-presenca"
+              className="relative flex flex-col border border-[#E2E8F0] bg-white p-7 border-l-4 border-l-[#E3000F]"
+            >
+              <div className="flex items-start justify-between">
+                <div className="flex h-12 w-12 items-center justify-center bg-[#E3000F] text-white">
+                  <ShieldAlert className="h-6 w-6" strokeWidth={2.2} />
+                </div>
+                <span className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-slate-400">
+                  01
+                </span>
+              </div>
+              <p className="mt-6 font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#E3000F]">
+                Presença e Vestimenta
+              </p>
+              <h3 className="font-heading mt-2 text-xl font-bold leading-snug text-[#1A1A2E]">
+                Frequência mínima e código de vestuário
+              </h3>
+
+              <div className="mt-5 border-l-2 border-[#E3000F] bg-[#FEF2F2] px-4 py-3">
+                <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#E3000F]">
+                  Presença Mínima
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-[#1A1A2E]">
+                  É exigido o mínimo de <strong>75% de presença</strong> para
+                  aprovação no curso.
+                </p>
+              </div>
+
+              <div className="mt-4">
+                <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#1A1A2E]">
+                  Restrições de Vestimenta
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                  É fundamental zelar pelas normas da instituição.
+                  <span className="block mt-2 font-semibold text-[#1A1A2E]">
+                    Não é permitido o uso de:
+                  </span>
+                </p>
+                <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
+                  {[
+                    "Boné ou similares",
+                    "Chinelo ou sandálias",
+                    "Bermudas, regatas, saias ou vestidos",
+                    "Camisetas/agasalhos de times de futebol",
+                    "Qualquer manifestação político-partidária",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-2">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-[#E3000F]" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+
+            {/* Card 2 — Cancelamento de Matrícula */}
+            <article
+              data-testid="diretriz-card-cancelamento"
+              className="relative flex flex-col border border-[#E2E8F0] bg-white p-7 border-l-4 border-l-[#1A1A2E]"
+            >
+              <div className="flex items-start justify-between">
+                <div className="flex h-12 w-12 items-center justify-center bg-[#1A1A2E] text-white">
+                  <Info className="h-6 w-6" strokeWidth={2.2} />
+                </div>
+                <span className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-slate-400">
+                  02
+                </span>
+              </div>
+              <p className="mt-6 font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#1A1A2E]">
+                Cancelamento de Matrícula
+              </p>
+              <h3 className="font-heading mt-2 text-xl font-bold leading-snug text-[#1A1A2E]">
+                Como funciona o cancelamento
+              </h3>
+
+              <div className="mt-5 border border-[#E2E8F0] bg-[#F7FAFC] px-4 py-3">
+                <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#0055A4]">
+                  Cursos Gratuitos
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-[#1A1A2E]">
+                  Cancelados <strong>automaticamente</strong> ao registrar{" "}
+                  <strong>duas faltas consecutivas</strong> sem prévio aviso.
+                </p>
+              </div>
+
+              <div className="mt-4 border border-[#E2E8F0] bg-[#F7FAFC] px-4 py-3">
+                <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#0055A4]">
+                  Cursos Pagos
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-[#1A1A2E]">
+                  Cancelamento <strong>não é automático</strong>. O aluno deve
+                  formalizar a desistência <strong>presencialmente</strong> ou
+                  pelo e-mail da secretaria.
+                </p>
+              </div>
+
+              <p className="mt-5 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-slate-400">
+                Em caso de dúvida, procure a secretaria
+              </p>
+            </article>
+
+            {/* Card 3 — Secretaria */}
+            <article
+              data-testid="diretriz-card-secretaria"
+              className="relative flex flex-col border border-[#E2E8F0] bg-white p-7 border-l-4 border-l-[#0055A4]"
+            >
+              <div className="flex items-start justify-between">
+                <div className="flex h-12 w-12 items-center justify-center bg-[#0055A4] text-white">
+                  <Building2 className="h-6 w-6" strokeWidth={2.2} />
+                </div>
+                <span className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-slate-400">
+                  03
+                </span>
+              </div>
+              <p className="mt-6 font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#0055A4]">
+                Secretaria
+              </p>
+              <h3 className="font-heading mt-2 text-xl font-bold leading-snug text-[#1A1A2E]">
+                Canais oficiais de atendimento
+              </h3>
+
+              <ul className="mt-5 space-y-3">
+                <li className="flex items-start gap-3 border border-[#E2E8F0] bg-[#F7FAFC] px-4 py-3">
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#0055A4]" />
+                  <div>
+                    <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#0055A4]">
+                      Telefone
+                    </p>
+                    <a
+                      href="tel:+551839028501"
+                      data-testid="secretaria-tel"
+                      className="font-heading text-base font-bold text-[#1A1A2E] hover:text-[#0055A4]"
+                    >
+                      (18) 3902-8501
+                    </a>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3 border border-[#E2E8F0] bg-[#F7FAFC] px-4 py-3">
+                  <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#E3000F]" />
+                  <div>
+                    <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#E3000F]">
+                      WhatsApp
+                    </p>
+                    <a
+                      href="https://wa.me/5518982060021"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-testid="secretaria-whatsapp"
+                      className="font-heading text-base font-bold text-[#1A1A2E] hover:text-[#E3000F]"
+                    >
+                      (18) 98206-0021
+                    </a>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3 border border-[#E2E8F0] bg-[#F7FAFC] px-4 py-3">
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#0055A4]" />
+                  <div className="min-w-0">
+                    <p className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#0055A4]">
+                      E-mail
+                    </p>
+                    <a
+                      href="mailto:secretaria914@sp.senai.br"
+                      data-testid="secretaria-email"
+                      className="font-heading block truncate text-base font-bold text-[#1A1A2E] hover:text-[#0055A4]"
+                    >
+                      secretaria914@sp.senai.br
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
 
         {/* FINAL CTA */}
         <div

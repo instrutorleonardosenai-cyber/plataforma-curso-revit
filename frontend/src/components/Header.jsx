@@ -18,7 +18,7 @@ export const Header = () => {
           </div>
           <div className="leading-tight">
             <p className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#0055A4]">
-              SENAI · EAD
+              SENAI · Apoio Presencial
             </p>
             <p className="font-heading text-base font-bold text-[#1A1A2E]">
               Revit Architecture

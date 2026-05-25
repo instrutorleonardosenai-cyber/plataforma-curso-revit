@@ -1,4 +1,4 @@
-import { Compass, Mail } from "lucide-react";
+import { Compass, MessagesSquare, MessageCircle } from "lucide-react";
 
 export const Footer = () => {
   return (
@@ -14,7 +14,7 @@ export const Footer = () => {
             </div>
             <div>
               <p className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#0055A4]">
-                SENAI · Plataforma EAD
+                SENAI · Apoio Presencial
               </p>
               <p className="font-heading text-base font-bold text-[#1A1A2E]">
                 Revit Architecture 40h
@@ -45,12 +45,42 @@ export const Footer = () => {
             Suporte
           </p>
           <p className="mt-4 text-sm leading-relaxed text-slate-600">
-            Em caso de dúvidas sobre as atividades práticas, entre em contato com
-            o instrutor responsável pela disciplina.
+            Para envio de atividades, dúvidas técnicas e suporte rápido durante
+            o curso, utilize os canais oficiais disponibilizados pelo docente.
           </p>
-          <div className="mt-4 flex items-center gap-2 text-sm text-[#1A1A2E]">
-            <Mail className="h-4 w-4 text-[#0055A4]" />
-            instrutor@senai.com.br
+          <div className="mt-5 space-y-3">
+            <div
+              data-testid="support-classroom"
+              className="flex items-start gap-3 border border-[#E2E8F0] bg-white px-4 py-3"
+            >
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#0055A4] text-white">
+                <MessagesSquare className="h-4 w-4" strokeWidth={2.3} />
+              </div>
+              <div>
+                <p className="font-heading text-sm font-bold text-[#1A1A2E]">
+                  Google Classroom
+                </p>
+                <p className="text-xs leading-snug text-slate-600">
+                  Envio de atividades e dúvidas técnicas
+                </p>
+              </div>
+            </div>
+            <div
+              data-testid="support-whatsapp"
+              className="flex items-start gap-3 border border-[#E2E8F0] bg-white px-4 py-3"
+            >
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#E3000F] text-white">
+                <MessageCircle className="h-4 w-4" strokeWidth={2.3} />
+              </div>
+              <div>
+                <p className="font-heading text-sm font-bold text-[#1A1A2E]">
+                  WhatsApp
+                </p>
+                <p className="text-xs leading-snug text-slate-600">
+                  Suporte rápido · Número fornecido pelo docente em sala
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -59,7 +89,7 @@ export const Footer = () => {
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-2 px-6 py-5 text-xs text-slate-500 sm:flex-row sm:items-center lg:px-10">
           <p>© {new Date().getFullYear()} SENAI · Todos os direitos reservados.</p>
           <p className="font-mono-tech uppercase tracking-[0.14em]">
-            Plataforma EAD · Versão 1.0
+            Apoio Presencial · Versão 1.0
           </p>
         </div>
       </div>
