@@ -1,0 +1,228 @@
+{
+  "course": {
+    "title": "Revit Architecture - Formação Profissional",
+    "subtitle": "Aperfeiçoamento Profissional",
+    "hours": 40,
+    "institution": "SENAI",
+    "instructor": "Cleverson Leonardo dos Santos",
+    "objective": "Capacitar profissionais para o domínio completo da modelagem BIM no Revit Architecture, abrangendo desde a interface inicial até a entrega de projetos legais e executivos com diagramação técnica em padrão ABNT.",
+    "audience": "Arquitetos, engenheiros, técnicos em edificações e estudantes da área de construção civil."
+  },
+  "modules": [
+    {
+      "id": "A",
+      "title": "Fundamentos e Interface",
+      "hours": 9,
+      "summary": "Familiarização com o ambiente de trabalho do Revit, configurações iniciais, sistema de coordenadas e famílias.",
+      "lessons": [
+        {
+          "id": "01",
+          "module_id": "A",
+          "number": 1,
+          "title": "Interface do Software",
+          "topics": "Vistas, Plano 3D, Navegador de Projetos e Propriedades",
+          "hours": 3,
+          "activity": "Configurar as unidades do projeto, organizar o navegador e salvar o template inicial (.rte).",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "02",
+          "module_id": "A",
+          "number": 2,
+          "title": "Navegação e Importação",
+          "topics": "Área de trabalho, Câmera, Importação de DWG",
+          "hours": 3,
+          "activity": "Importar a planta baixa em CAD fornecida no Drive, travar (pin) e alinhar a origem.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "03",
+          "module_id": "A",
+          "number": 3,
+          "title": "Configurações Iniciais",
+          "topics": "Sistema de Coordenadas e Famílias",
+          "hours": 3,
+          "activity": "Configurar os níveis da edificação (Térreo, Superior, Coberta) e carregar as famílias básicas de portas e janelas.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Modelagem Arquitetônica",
+      "hours": 12,
+      "summary": "Construção dos elementos arquitetônicos principais: alvenaria, esquadrias, pisos, forros, telhados e terreno.",
+      "lessons": [
+        {
+          "id": "04",
+          "module_id": "B",
+          "number": 4,
+          "title": "Paredes",
+          "topics": "Elementos construtivos",
+          "hours": 3,
+          "activity": "Levantar a alvenaria interna e externa sobre a base CAD importada.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "05",
+          "module_id": "B",
+          "number": 5,
+          "title": "Esquadrias",
+          "topics": "Portas e Janelas",
+          "hours": 3,
+          "activity": "Inserir e ajustar os parâmetros de altura e peitoril de todas as portas e janelas do projeto.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "06",
+          "module_id": "B",
+          "number": 6,
+          "title": "Superfícies Horizontais",
+          "topics": "Pisos e Forros",
+          "hours": 3,
+          "activity": "Modelar a laje de piso com desníveis (áreas molhadas) e o forro de gesso.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "07",
+          "module_id": "B",
+          "number": 7,
+          "title": "Cobertura e Implantação",
+          "topics": "Telhados e Terreno",
+          "hours": 3,
+          "activity": "Criar a superfície topográfica, o platô e modelar o telhado com inclinação parametrizada.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Estrutura e Circulação",
+      "hours": 9,
+      "summary": "Lançamento da estrutura de concreto, circulação vertical e geração da documentação gráfica do projeto.",
+      "lessons": [
+        {
+          "id": "08",
+          "module_id": "C",
+          "number": 8,
+          "title": "Esqueleto Estrutural",
+          "topics": "Pilares, Vigas e Lajes",
+          "hours": 3,
+          "activity": "Lançar a estrutura de concreto armado compatibilizada com a arquitetura.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "09",
+          "module_id": "C",
+          "number": 9,
+          "title": "Circulação Vertical",
+          "topics": "Escadas e Guarda-corpos",
+          "hours": 3,
+          "activity": "Modelar a escada principal respeitando a fórmula de Blondel e aplicar o guarda-corpo.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "10",
+          "module_id": "C",
+          "number": 10,
+          "title": "Documentação Gráfica",
+          "topics": "Cortes, Elevações e Modelos 3D",
+          "hours": 3,
+          "activity": "Gerar dois cortes passando por áreas molhadas e escada, e configurar as elevações das fachadas.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Renderização e Entrega Final",
+      "hours": 10,
+      "summary": "Extração de dados, aplicação de materiais, renderização, diagramação de pranchas e entrega final do projeto.",
+      "lessons": [
+        {
+          "id": "11",
+          "module_id": "D",
+          "number": 11,
+          "title": "Extração de Dados",
+          "topics": "Anotações, Cotas, Textos e Cálculo de Volume",
+          "hours": 3,
+          "activity": "Cotar ambientes, inserir identificadores de portas/janelas e extrair a tabela de quantitativos.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "12",
+          "module_id": "D",
+          "number": 12,
+          "title": "Apresentação",
+          "topics": "Materiais, Luzes e Renderização",
+          "hours": 3,
+          "activity": "Aplicar materiais nas fachadas, configurar luz solar e renderizar duas imagens.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "13",
+          "module_id": "D",
+          "number": 13,
+          "title": "Diagramação",
+          "topics": "Montagem de Pranchas",
+          "hours": 3,
+          "activity": "Inserir as vistas, tabelas e renderizações nas pranchas com carimbo padrão ABNT.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        },
+        {
+          "id": "14",
+          "module_id": "D",
+          "number": 14,
+          "title": "ENTREGA FINAL",
+          "topics": "Exportação e Entrega de Pranchas",
+          "hours": 1,
+          "is_final": true,
+          "activity": "Exportar e entregar os arquivos em PDF contendo: 1) Folha de Projeto Legal, 2) Folha de Projeto Executivo, 3) Planta Humanizada.",
+          "resources": {
+            "pdf_url": "#",
+            "base_file_url": "#"
+          }
+        }
+      ]
+    }
+  ]
+}
